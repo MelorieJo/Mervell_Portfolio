@@ -8,3 +8,10 @@ Created from the perspective of an artist living in tropical Singapore, this pie
 - Random() distributions were used to render scenes as sparse point, making the art look like groups of cloud particles rather than solid continuous surfaces.
 - FrameRate() is set to low to counteract human persistence of vision, making individual frame-to-frame particle updates perceptible.
 
+# AI Acknowledgments: 
+In accordance with academic integrity and transparency guidelines, the following generative AI tools were used during the development of this project:
+- **GitHub Copilot (in Visual Studio Code):** Used as an interactive learning aid to explain existing code logic, understand unfamiliar syntax, and debug errors. All final code implementation and architecture decisions were verified by the author.
+- **Google Gemini:** Used to structure and refine the wording of this `README.md` documentation.
+
+# Original Author Contributions (Self): 
+All conceptual framing, artistic narratives, personal reflections, experimental design, and critical analyses presented in this document are entirely my own original work.
