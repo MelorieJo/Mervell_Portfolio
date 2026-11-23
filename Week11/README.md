@@ -56,12 +56,16 @@ Prompt: Generate for me A four-panel anime comic grid divided into four rows, il
 **Output Img**<br>
 <img width="350" alt="Output_Gemini" src="https://github.com/user-attachments/assets/23d2431c-3766-4c71-bf50-6b0c2be3d146" /><br>
 
-# References:
+# References
 - Reynolds, C. W. (1987). Flocks, herds and schools: A distributed behavioral model. ACM SIGGRAPH Computer Graphics, 21(4), 25–34.
 - Isola, P., Zhu, J. Y., Zhou, T., & Efros, A. A. (2017). Image-to-Image Translation with Conditional Adversarial Networks (pix2pix). CVPR.
 - ByteDance Research. USO: Unified Style and Subject-Driven Generation. https://github.com/bytedance/USO
 
-# AI Acknowledgments: 
+# AI Acknowledgments 
 In accordance with academic integrity and transparency guidelines, the following generative AI tools were used during the development of this project:
 - **GitHub Copilot (in Visual Studio Code):** Used as an interactive learning aid to explain existing code logic, understand unfamiliar syntax, and debug errors. All final code implementation and architecture decisions were verified by the author.
-- **Google Gemini:** Used to structure and refine the wording of this `README.md` documentation. 
+- **Google Gemini:** Used to structure and refine the wording of this `README.md` documentation.
+
+# Original Author Contributions 
+All conceptual framing, artistic narratives, personal reflections, experimental design, and critical analyses presented in this document are entirely my own original work.
+
