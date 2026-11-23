@@ -7,8 +7,11 @@ The work uses a dynamic loop which symbolises personal growth across different s
 ## Technical Implementation 
 The modulo operator creates a repeating harmonic cycle that allows a dense and multi-layered visual history to build over time. 
 
-# AI Acknowledgments: 
+# AI Acknowledgments 
 In accordance with academic integrity and transparency guidelines, the following generative AI tools were used during the development of this project:
 - **GitHub Copilot (in Visual Studio Code):** Used as an interactive learning aid to explain existing code logic, understand unfamiliar syntax, and debug errors. All final code implementation and architecture decisions were verified by the author.
-- **Google Gemini:** Used to structure and refine the wording of this `README.md` documentation. 
+- **Google Gemini:** Used to structure and refine the wording of this `README.md` documentation.
+
+# Original Author Contributions 
+All conceptual framing, artistic narratives, personal reflections, experimental design, and critical analyses presented in this document are entirely my own original work.
 
