@@ -23,3 +23,10 @@ These paintings explores the push-and-pull tension of anxious and avoidant behav
   3. Alignment: Velocity matching across neighbouring agents to sustain collective flow
 - Momentum function was used to apply velocity limits and drag damping so trajectories curve organically like brushstrokes
      
+# AI Acknowledgments 
+In accordance with academic integrity and transparency guidelines, the following generative AI tools were used during the development of this project:
+- **GitHub Copilot (in Visual Studio Code):** Used as an interactive learning aid to explain existing code logic, understand unfamiliar syntax, and debug errors. All final code implementation and architecture decisions were verified by the author.
+- **Google Gemini:** Used to structure and refine the wording of this `README.md` documentation.
+
+# Original Author Contributions 
+All conceptual framing, artistic narratives, personal reflections, experimental design, and critical analyses presented in this document are entirely my own original work.
